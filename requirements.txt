@@ -1,0 +1,61 @@
+# Core ML/AI
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.36.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.3
+
+# Vision Models
+qwen-vl-utils>=0.0.5
+timm>=0.9.12
+einops>=0.7.0
+
+# OCR
+easyocr>=1.7.1
+# paddleocr>=2.7.3  # Optional - uncomment if needed
+# pytesseract>=0.3.10  # Optional - uncomment if needed
+
+# Image Processing
+opencv-python>=4.8.1
+Pillow>=10.1.0
+scikit-image>=0.22.0
+
+# LLM/Agent Framework (Optional - for future enhancements)
+# langchain>=0.1.0
+# langchain-core>=0.1.10
+# langchain-community>=0.0.13
+
+# Vector Store (for CLIP embeddings)
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+ftfy>=6.1.1
+regex>=2023.10.3
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.0.0
+tqdm>=4.66.1
+numpy>=1.24.3
+pandas>=2.1.4
+
+# Visualization
+matplotlib>=3.8.2
+seaborn>=0.13.0
+
+# Demo
+gradio>=4.12.0
+# streamlit>=1.29.0  # Optional - not currently used
+
+# Testing
+pytest>=7.4.3
+pytest-cov>=4.1.0
+
+# Development
+black>=23.12.1
+flake8>=7.0.0
+# mypy>=1.7.1  # Optional - for type checking
+
+# Optional Dependencies (install separately if needed)
+# CLIP: pip install git+https://github.com/openai/CLIP.git
+# TruFor: See docs/INSTALLATION.md
